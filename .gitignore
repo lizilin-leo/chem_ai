@@ -1,0 +1,26 @@
+# 数据：体积大、可重下
+data/raw/
+data/processed/
+*.sdf
+*.parquet
+*.pkl
+*.pt
+
+# 环境与缓存
+.venv/
+venv/
+env*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 密钥：绝对不进仓库
+.env
+.env.*
+secrets.toml
+*.key
+config.local.*
+
+# 系统垃圾
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.sdf binary
+*.parquet binary
+*.pt binary
+*.pkl binary
+*.png binary
+*.pdf binary
